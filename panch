@@ -1,0 +1,21 @@
+# === CONFIGURATION ===
+# Remplace ci-dessous par ton vrai dépôt GitHub :
+REMOTE_URL="https://github.com/Panch11410/Commit/new/main"
+
+# === SCRIPT ===
+echo "🧹 Nettoyage de l'historique Git..."
+rm -rf .git
+
+echo "⚙️ Réinitialisation du dépôt..."
+git init
+git add .
+git commit -m "Initial commit"
+
+echo "🌐 Configuration de la branche et du dépôt distant..."
+git branch -M main
+git remote add origin "$REMOTE_URL"
+
+echo "🚀 Envoi sur GitHub..."
+git push -u origin main -f
+
+echo "✅ Fini ! Ton dépôt contient maintenant un seul commit propre."
